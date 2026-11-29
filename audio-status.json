@@ -1,34 +1,38 @@
 {
-  "attempted": 7,
+  "attempted": 8,
   "published": 0,
   "failures": [
     {
       "url": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-b8af16a5-f906-5eb1-99de-7b18deed13de/job-1795929078056/article-b8af16a5-f906-5eb1-99de-7b18deed13de-job-1795929078056.mp3', '--title', 'Mike Love, Polarizing and Litigious Beach Boys Singer, Dies at 85', '--rights-confirmed']' returned non-zero exit status 1."
-    },
-    {
-      "url": "https://www.nytimes.com/2026/11/21/world/europe/spain-sanchez-interview-election-basketball.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/21/world/europe/spain-sanchez-interview-election-basketball.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-78310fce-e249-5cb6-a575-fe6a6b77351f/job-1795265698829/article-78310fce-e249-5cb6-a575-fe6a6b77351f-job-1795265698829.mp3', '--title', 'On the Trail With Spain\u2019s Prime Minister, as He Tries to Pull Out a Win', '--rights-confirmed']' returne"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-9691f745-dbd1-5df2-abb2-49ff45966358/job-1795908449072/article-9691f745-dbd1-5df2-abb2-49ff45966358-job-1795908449072.mp3', '--title', 'Netanyahu, Under Pressure, Offers Rival Lead in Unity Government', '--rights-confirmed']' returned no"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/11/28/us/travel-worries-thanksgiving-weekend.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/28/us/travel-worries-thanksgiving-weekend.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-d0bc324e-201b-5aa6-805b-c704b39ef2d8/job-1795907153254/article-d0bc324e-201b-5aa6-805b-c704b39ef2d8-job-1795907153254.mp3', '--title', 'Travelers Pack Caution and Patience as They Head to Airports', '--rights-confirmed']' returned non-zero exit status 1."
-    },
-    {
-      "url": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-ed4b0ad5-3b55-5345-9069-d3f7b44dbba4/job-1795905855249/article-ed4b0ad5-3b55-5345-9069-d3f7b44dbba4-job-1795905855249.mp3', '--title', 'Black Friday Shoppers Spend Big on Tech Despite Tight Budgets', '--rights-confirmed']' returned non-zero exit status 1."
-    },
-    {
-      "url": "https://www.nytimes.com/2026/11/28/opinion/trump-icc-hague-duerte-garganta.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/11/27/world/europe/santiago-abascal-vox-spain-far-right.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/27/world/europe/santiago-abascal-vox-spain-far-right.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-282a6ad9-2f4a-5cd7-a0a1-33d8b5da381d/job-1795790738550/article-282a6ad9-2f4a-5cd7-a0a1-33d8b5da381d-job-1795790738550.mp3', '--title', 'Spain\u2019s Far-Right Era Ended in 1975. Will This Man Change That?', '--rights-confirmed']' returned non-zero exit"
+      "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/11/29/opinion/ai-zombie-celebrities.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/11/29/briefing/the-most-memorable-gift.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/11/28/science/ai-math-physics-next.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     }
   ]
 }
