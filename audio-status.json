@@ -3,36 +3,36 @@
   "published": 0,
   "failures": [
     {
-      "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-e9f6936e-9d9a-5ebf-a078-4db78e31f6cd/job-1796003614876/article-e9f6936e-9d9a-5ebf-a078-4db78e31f6cd-job-1796003614876.mp3', '--title', 'Who Is Alberto N\u00fa\u00f1ez Feij\u00f3o, Spain\u2019s Presumed New Leader?', '--rights-confirmed']' returned non-zero exit status 1."
+      "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-9df17a07-15be-5fe0-b37d-365550367e1b/job-1796081313297/article-9df17a07-15be-5fe0-b37d-365550367e1b-job-1796081313297.mp3', '--title', 'Held Back on Gaza Deal, Trump Convenes Board of Peace', '--rights-confirmed']' returned non-zero exit status 1."
     },
     {
-      "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-4c8b29b5-11cd-5ef4-9d90-9407760968de/job-1795998945093/article-4c8b29b5-11cd-5ef4-9d90-9407760968de-job-1795998945093.mp3', '--title', 'Pedro S\u00e1nchez Loses Re-Election in Spain to Conservatives', '--rights-confirmed']' returned non-zero exit status 1"
+      "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-871fcd26-e33e-5aa1-8f99-e66d18a45222/job-1796046947082/article-871fcd26-e33e-5aa1-8f99-e66d18a45222-job-1796046947082.mp3', '--title', 'Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe', '--rights-confirmed']' returned non-zero exit status 1"
     },
     {
-      "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout",
-      "error": "HTTP 200; Content-Type: text/html; charset=utf-8; final host: www.nytimes.com\nReceived 751185 approximate HTML bytes\nAudio source discovery failed: No audio tag or og:audio metadata found in the server HTML; the player may be rendered by JavaScript or unavailable for this article"
+      "url": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-edda0137-7f25-53b6-b8b0-e3e8efa50386/job-1796060526921/article-edda0137-7f25-53b6-b8b0-e3e8efa50386-job-1796060526921.mp3', '--title', 'Jensen Huang in the Hot Seat', '--rights-confirmed']' returned non-zero exit status 1."
     },
     {
-      "url": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-6a19c4b6-1351-5b98-8cce-3fcf88c132da/job-1795965066492/article-6a19c4b6-1351-5b98-8cce-3fcf88c132da-job-1795965066492.mp3', '--title', 'Mike Love Hated (and Relished) Being the Beach Boys\u2019 \u2018Villain\u2019', '--rights-confirmed']' returned non-zero exit statu"
+      "url": "https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-b6d83e43-5e2f-553a-a740-993b0c886aab/job-1796070416330/article-b6d83e43-5e2f-553a-a740-993b0c886aab-job-1796070416330.mp3', '--title', 'ICE Released a Mentally Ill Haitian Immigrant. Days Later, She Died.', '--rights-confirmed']' returned non-zero exit "
     },
     {
-      "url": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html",
-      "error": "HTTP 200; Content-Type: text/html; charset=utf-8; final host: www.nytimes.com\nReceived 288162 approximate HTML bytes\nAudio source discovery failed: No audio tag or og:audio metadata found in the server HTML; the player may be rendered by JavaScript or unavailable for this article"
+      "url": "https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-94ce45ca-50f2-5314-8f34-ae3a8e359f7a/job-1796039359545/article-94ce45ca-50f2-5314-8f34-ae3a8e359f7a-job-1796039359545.mp3', '--title', 'Health Care Is the Affordability Crisis', '--rights-confirmed']' returned non-zero exit status 1."
     },
     {
-      "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
-      "error": "HTTP 200; Content-Type: text/html; charset=utf-8; final host: www.nytimes.com\nReceived 468427 approximate HTML bytes\nAudio source discovery failed: No audio tag or og:audio metadata found in the server HTML; the player may be rendered by JavaScript or unavailable for this article"
+      "url": "https://www.nytimes.com/2026/11/30/opinion/democrats-governors-trump-veto.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-bde6a64b-4463-5dcd-93f5-dcdc571038b0/job-1795975428520/article-bde6a64b-4463-5dcd-93f5-dcdc571038b0-job-1795975428520.mp3', '--title', 'No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End', '--rights-confirmed']' returned non-"
+      "url": "https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-6bc36034-b6ef-54dc-9c4b-6b803d3f3f26/job-1795946516544/article-6bc36034-b6ef-54dc-9c4b-6b803d3f3f26-job-1795946516544.mp3', '--title', '\u2018I Am Not a Doomer\u2019: Mark Cuban on Health Care, A.I. and Texas Politics', '--rights-confirmed']' returned non-z"
+      "url": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     }
   ]
 }
