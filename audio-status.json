@@ -3,36 +3,36 @@
   "published": 0,
   "failures": [
     {
-      "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-9df17a07-15be-5fe0-b37d-365550367e1b/job-1796081313297/article-9df17a07-15be-5fe0-b37d-365550367e1b-job-1796081313297.mp3', '--title', 'Held Back on Gaza Deal, Trump Convenes Board of Peace', '--rights-confirmed']' returned non-zero exit status 1."
+      "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-3948ca26-3476-59f8-b3f5-16691c0f1e8b/job-1796173445705/article-3948ca26-3476-59f8-b3f5-16691c0f1e8b-job-1796173445705.mp3', '--title', 'Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96', '--rights-confirmed']' returned non-zero exit status 1."
     },
     {
-      "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-871fcd26-e33e-5aa1-8f99-e66d18a45222/job-1796046947082/article-871fcd26-e33e-5aa1-8f99-e66d18a45222-job-1796046947082.mp3', '--title', 'Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe', '--rights-confirmed']' returned non-zero exit status 1"
+      "url": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-098bc0b3-0d44-51e5-be9a-3e2447c83100/job-1796167884213/article-098bc0b3-0d44-51e5-be9a-3e2447c83100-job-1796167884213.mp3', '--title', 'House Passes BAAJA Permitting Bill, Sending to Trump to Sign', '--rights-confirmed']' returned non-zero exit status 1."
     },
     {
-      "url": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-edda0137-7f25-53b6-b8b0-e3e8efa50386/job-1796060526921/article-edda0137-7f25-53b6-b8b0-e3e8efa50386-job-1796060526921.mp3', '--title', 'Jensen Huang in the Hot Seat', '--rights-confirmed']' returned non-zero exit status 1."
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-a45466a6-90aa-5d57-99c1-79a67461d9c1/job-1796177461535/article-a45466a6-90aa-5d57-99c1-79a67461d9c1-job-1796177461535.mp3', '--title', 'Nvidia\u2019s Jensen Huang Tells Congress He Doesn\u2019t Think He Revealed Secrets During Affair', '--rights-confirmed']' retur"
     },
     {
-      "url": "https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-b6d83e43-5e2f-553a-a740-993b0c886aab/job-1796070416330/article-b6d83e43-5e2f-553a-a740-993b0c886aab-job-1796070416330.mp3', '--title', 'ICE Released a Mentally Ill Haitian Immigrant. Days Later, She Died.', '--rights-confirmed']' returned non-zero exit "
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/banks-treasury-venezuela-funds.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/01/us/politics/banks-treasury-venezuela-funds.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-d98e1be5-6bd3-52d1-a3b1-ee745d70da3e/job-1796166085622/article-d98e1be5-6bd3-52d1-a3b1-ee745d70da3e-job-1796166085622.mp3', '--title', 'Banks See Red Flags in U.S. Requests on Venezuela Money Transfers', '--rights-confirmed']' returned non-zero exit stat"
     },
     {
-      "url": "https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-94ce45ca-50f2-5314-8f34-ae3a8e359f7a/job-1796039359545/article-94ce45ca-50f2-5314-8f34-ae3a8e359f7a-job-1796039359545.mp3', '--title', 'Health Care Is the Affordability Crisis', '--rights-confirmed']' returned non-zero exit status 1."
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/vance-republicans-health-care-alabama.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/01/us/politics/vance-republicans-health-care-alabama.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-417bcbc8-4f0f-55a3-947b-f5698c9141c8/job-1796166078739/article-417bcbc8-4f0f-55a3-947b-f5698c9141c8-job-1796166078739.mp3', '--title', 'Vance Says Republicans Sent Message Only \u2018Communists\u2019 Could Fix Health Care', '--rights-confirmed']' returned n"
     },
     {
-      "url": "https://www.nytimes.com/2026/11/30/opinion/democrats-governors-trump-veto.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-3727aec6-a148-5e27-b15c-919d6ef75458/job-1796174741605/article-3727aec6-a148-5e27-b15c-919d6ef75458-job-1796174741605.mp3', '--title', 'Senator Says Lutnick Refusing to Testify On Chip Exports', '--rights-confirmed']' returned non-zero exit status 1."
     },
     {
-      "url": "https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/01/movies/michael-caine-performances-streaming.html",
+      "error": "HTTP 200; Content-Type: text/html; charset=utf-8; final host: www.nytimes.com\nReceived 351331 approximate HTML bytes\nAudio source discovery failed: No audio tag or og:audio metadata found in the server HTML; the player may be rendered by JavaScript or unavailable for this article"
     },
     {
-      "url": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-7b44ea12-9086-518f-a4db-d6941ff0eda3/job-1796154327789/article-7b44ea12-9086-518f-a4db-d6941ff0eda3-job-1796154327789.mp3', '--title', 'Chuck Schumer Elected Senate Majority Leader, Defeating Chris Van Hollen', '--rights-confirmed']' r"
     }
   ]
 }
