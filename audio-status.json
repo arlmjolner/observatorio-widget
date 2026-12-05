@@ -3,36 +3,36 @@
   "published": 0,
   "failures": [
     {
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/04/us/ice-shooting-san-antonio.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+    },
+    {
+      "url": "https://www.nytimes.com/2026/12/04/us/ericka-lomick-texas-house-felony-conviction.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+    },
+    {
       "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-60f9cbb8-da48-5853-b424-3d23d0d33768/job-1796417138191/article-60f9cbb8-da48-5853-b424-3d23d0d33768-job-1796417138191.mp3', '--title', 'John Bolton Is Sentenced to 6 Months for Mishandling Classified Information', '--rights-confirmed']' returned no"
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/04/us/politics/tiktok-candidates-corporate-pac-money.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/04/us/politics/tiktok-candidates-corporate-pac-money.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-c363f04a-83ee-576e-84a5-8f1dce287dc5/job-1796408188156/article-c363f04a-83ee-576e-84a5-8f1dce287dc5-job-1796408188156.mp3', '--title', 'TikTok\u2019s Stocking the Capitol Rates Candidates on Super PAC and Corporate Cash Ties', '--rights-confirmed']' re"
+      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-b556d883-b33d-51be-a027-bc3a16d31d50/job-1796405407252/article-b556d883-b33d-51be-a027-bc3a16d31d50-job-1796405407252.mp3', '--title', 'Trump\u2019s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses', '--rights-confirmed'"
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/uss-cole-bombing-fort-hood-shooter.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-85757e64-cc5b-51d1-94d0-e3bfad993a44/job-1796348806168/article-85757e64-cc5b-51d1-94d0-e3bfad993a44-job-1796348806168.mp3', '--title', 'The Key Moment in Jensen Huang\u2019s Senate Testimony', '--rights-confirmed']' returned non-zero exit status 1."
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-50c14b6b-a7c2-535e-97ca-888af3f94c51/job-1796401390479/article-50c14b6b-a7c2-535e-97ca-888af3f94c51-job-1796401390479.mp3', '--title', 'How a Falling Unemployment Rate Squares With a Drop in Hiring', '--rights-confirmed']' returned non-zero exit sta"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-81d4e68e-50d5-57b7-b8d6-3c2467fe8dff/job-1796384688493/article-81d4e68e-50d5-57b7-b8d6-3c2467fe8dff-job-1796384688493.mp3', '--title', 'On the Grill', '--rights-confirmed']' returned non-zero exit status 1."
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-61d5a3a5-90a2-54fb-9159-ad3f89307fc8/job-1796383190284/article-61d5a3a5-90a2-54fb-9159-ad3f89307fc8-job-1796383190284.mp3', '--title', 'Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports', '--rights-confirmed']' returned non-zero exit s"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/04/us/bus-driver-shot-culver-city-los-angeles.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/04/us/bus-driver-shot-culver-city-los-angeles.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-133b6d71-78d0-542d-a573-fd0e604751be/job-1796378534637/article-133b6d71-78d0-542d-a573-fd0e604751be-job-1796378534637.mp3', '--title', 'The Tragic Last Stop in a Bus Driver\u2019s Joyful Life', '--rights-confirmed']' returned non-zero exit status 1."
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     }
   ]
 }
