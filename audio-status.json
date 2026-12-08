@@ -3,36 +3,36 @@
   "published": 0,
   "failures": [
     {
-      "url": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-1c8982d8-89b1-55fa-b83e-44d7d400f42e/job-1796659312396/article-1c8982d8-89b1-55fa-b83e-44d7d400f42e-job-1796659312396.mp3', '--title', 'Israel\u2019s Eisenkot Faces Battle in Vote to Unseat Netanyahu', '--rights-confirmed']' returned non-ze"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-29ef920a-cc8c-570e-93de-80314d9eaaa8/job-1796689780929/article-29ef920a-cc8c-570e-93de-80314d9eaaa8-job-1796689780929.mp3', '--title', 'How China Exploited a Loophole to Access Nvidia Chips and American Money', '--rights-confirmed']' return"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/07/opinion/chuck-schumer-democrats-senate.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/07/opinion/chuck-schumer-democrats-senate.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-e69b5fe3-ad9c-56fe-a173-cab8d9c7cc63/job-1796674923552/article-e69b5fe3-ad9c-56fe-a173-cab8d9c7cc63-job-1796674923552.mp3', '--title', 'Chuck Schumer\u2019s Real Victory', '--rights-confirmed']' returned non-zero exit status 1."
     },
     {
-      "url": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/07/style/most-stylish-people-2026.html",
+      "error": "HTTP 200; Content-Type: text/html; charset=utf-8; final host: www.nytimes.com\nReceived 922727 approximate HTML bytes\nAudio source discovery failed: No audio tag or og:audio metadata found in the server HTML; the player may be rendered by JavaScript or unavailable for this article"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-dca8e49f-2940-50c3-a921-875401d22658/job-1796587086593/article-dca8e49f-2940-50c3-a921-875401d22658-job-1796587086593.mp3', '--title', 'Chuck Schumer Announces Retirement After Recent Criticisms From Democrats', '--rights-confirmed']' returned non"
+      "url": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominees-2027-list.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/07/movies/golden-globes-nominees-2027-list.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-8f3d9371-12e3-5518-aabb-a368cac80de8/job-1796665561705/article-8f3d9371-12e3-5518-aabb-a368cac80de8-job-1796665561705.mp3', '--title', 'Golden Globes 2027 Nominations: Full List of Nominees', '--rights-confirmed']' returned non-zero exit status 1."
     },
     {
-      "url": "https://www.nytimes.com/2026/12/06/us/nantucket-christmas-stroll-weekend.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-618231eb-3804-5670-aea8-00bbad86a90c/job-1796656711445/article-618231eb-3804-5670-aea8-00bbad86a90c-job-1796656711445.mp3', '--title', 'How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares', '--rights-confirmed']' returned non-zero exi"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surprises-2027-dune.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surprises-2027-dune.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-b6b5230b-a0f1-506b-a75e-54f9e8efa7d6/job-1796656544402/article-b6b5230b-a0f1-506b-a75e-54f9e8efa7d6-job-1796656544402.mp3', '--title', 'Golden Globes Snubs and Surprises: \u2018Dune: Part Three,\u2019 \u2018You Can See Everything\u2019 and More', '--rights-co"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/06/opinion/aging-death-living-forever-longevity.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-c2f8dab1-c937-558b-a37d-4259bd1adbaf/job-1796686375980/article-c2f8dab1-c937-558b-a37d-4259bd1adbaf-job-1796686375980.mp3', '--title', 'Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation', '--rights-confirmed']' returned non-zero exit statu"
     }
   ]
 }
