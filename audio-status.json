@@ -3,36 +3,36 @@
   "published": 0,
   "failures": [
     {
-      "url": "https://www.nytimes.com/2026/12/09/us/transgender-children-teens-medical-treatment.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-28909b74-b5a4-5e6e-adda-5120bd429fe5/job-1796938400816/article-28909b74-b5a4-5e6e-adda-5120bd429fe5-job-1796938400816.mp3', '--title', 'Rubio and Vance Diverge on Nvidia, Iran and the Future of \u2018America First\u2019', '--rights-confirmed']' returned non-zero exit status 1"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+      "error": "HTTP 200; Content-Type: text/html; charset=utf-8; final host: www.nytimes.com\nReceived 268683 approximate HTML bytes\nAudio source discovery failed: No audio tag or og:audio metadata found in the server HTML; the player may be rendered by JavaScript or unavailable for this article"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/09/opinion/trump-ai-memes-social-media.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-4925911b-9093-5f33-a376-4451f86db1cc/job-1796940267036/article-4925911b-9093-5f33-a376-4451f86db1cc-job-1796940267036.mp3', '--title', 'Israel\u2019s \u2018Evil Government\u2019 Is Gone', '--rights-confirmed']' returned non-zero exit status 1."
     },
     {
-      "url": "https://www.nytimes.com/2026/12/09/opinion/ocasio-cortez-president-senate.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-fbi-special-agent.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/us/politics/trump-fbi-special-agent.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-c7b7bd29-bfcf-5520-9e58-b56ec062d8d9/job-1796928275488/article-c7b7bd29-bfcf-5520-9e58-b56ec062d8d9-job-1796928275488.mp3', '--title', 'Special Agent Trump: At F.B.I., a President Eager for Titles Gains Another', '--rights-confirmed']' returned non-zero exit st"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/09/us/politics/ocasio-cortez-senate-congressional-career.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/israel-eisenkot-netanyahu-democrats.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/us/politics/israel-eisenkot-netanyahu-democrats.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-e00eb385-7791-53cf-a113-9f6ffc85cf72/job-1796941585766/article-e00eb385-7791-53cf-a113-9f6ffc85cf72-job-1796941585766.mp3', '--title', 'Netanyahu\u2019s Ouster as Israel\u2019s Prime Minister Gives Democrats Hope, and Some Caution', '--rights-confirmed']' ret"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/09/us/politics/alexandria-ocasio-cortez-women-2028-president.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-78b1955d-f381-5979-852d-723a3a04a999/job-1796939713510/article-78b1955d-f381-5979-852d-723a3a04a999-job-1796939713510.mp3', '--title', 'Read Gadi Eisenkot\u2019s Speech to Israel\u2019s Parliament', '--rights-confirmed']' returned non-zero exit status 1."
     },
     {
-      "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-third-country-deportations-what-to-know.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-fb92d97f-5105-57e5-8817-09e8fd2fd620/job-1796924706841/article-fb92d97f-5105-57e5-8817-09e8fd2fd620-job-1796924706841.mp3', '--title', 'Divided Fed Finalizes Looser Capital Rules for Banks', '--rights-confirmed']' returned non-zero exit status 1."
     },
     {
-      "url": "https://www.nytimes.com/2026/12/09/theater/best-theater-of-2026.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/10/us/texas-mayors-power-democratic-control.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/us/texas-mayors-power-democratic-control.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-b3662c52-1106-5ed8-8e4b-25acd5904717/job-1796922287481/article-b3662c52-1106-5ed8-8e4b-25acd5904717-job-1796922287481.mp3', '--title', 'Democrats Won Big in Texas. Now Mayors Want Their Power Back.', '--rights-confirmed']' returned non-zero exit status 1."
     }
   ]
 }
