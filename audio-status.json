@@ -3,36 +3,36 @@
   "published": 0,
   "failures": [
     {
-      "url": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-831c2c4a-1358-5383-b3e3-39fc82dad7f4/job-1796774770124/article-831c2c4a-1358-5383-b3e3-39fc82dad7f4-job-1796774770124.mp3', '--title', 'AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media', '--rights-confirmed']' "
+      "url": "https://www.nytimes.com/2026/12/09/us/transgender-children-teens-medical-treatment.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/08/us/samuel-braslow-dead.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/08/us/samuel-braslow-dead.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-ed8c38ac-e67e-5c1a-998c-2efffb454e8c/job-1796771488170/article-ed8c38ac-e67e-5c1a-998c-2efffb454e8c-job-1796771488170.mp3', '--title', 'Samuel Braslow, Who Investigated the World and Then His Own Cancer, Dies at 33', '--rights-confirmed']' returned non-zero exit status 1."
+      "url": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-7dee7ac5-b1ea-575f-8c02-82e3946997e2/job-1796769858329/article-7dee7ac5-b1ea-575f-8c02-82e3946997e2-job-1796769858329.mp3', '--title', 'Incoming Democrats Flex Their Muscle in Congress, Demanding Changes', '--rights-confirmed']' returned non-zero exit statu"
+      "url": "https://www.nytimes.com/2026/12/09/opinion/trump-ai-memes-social-media.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-dd4fdbf6-e1dc-5227-b205-83e9f520a779/job-1796768748796/article-dd4fdbf6-e1dc-5227-b205-83e9f520a779-job-1796768748796.mp3', '--title', 'Frank Miller, Comic Book Force Behind \u2018Sin City,\u2019 Batman and More, Has Died', '--rights-confirmed']' returned non-zero exit status 1."
+      "url": "https://www.nytimes.com/2026/12/09/opinion/ocasio-cortez-president-senate.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-58a0365a-22e3-509e-a9f8-1a15ebc76684/job-1796765571462/article-58a0365a-22e3-509e-a9f8-1a15ebc76684-job-1796765571462.mp3', '--title', 'JD Vance and Other 2028 Republican Hopefuls Splinter Over Nvidia Scandal', '--rights-confirmed']' returned non-zero e"
+      "url": "https://www.nytimes.com/2026/12/09/us/politics/ocasio-cortez-senate-congressional-career.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-11f1fa01-cfdd-5183-9bea-432c956d407e/job-1796750313306/article-11f1fa01-cfdd-5183-9bea-432c956d407e-job-1796750313306.mp3', '--title', 'AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II', '--rights-confirmed']' re"
+      "url": "https://www.nytimes.com/2026/12/09/us/politics/alexandria-ocasio-cortez-women-2028-president.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-085509c3-efcb-5d90-a60a-ac376a69d5d4/job-1796737967485/article-085509c3-efcb-5d90-a60a-ac376a69d5d4-job-1796737967485.mp3', '--title', 'Trump\u2019s Latest Kennedy Center Vision? So Many Columns.', '--rights-confirmed']' returned non-zero exit s"
+      "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-third-country-deportations-what-to-know.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/11/19/opinion/the-tuners-international-chopin-piano-competition.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/11/19/opinion/the-tuners-international-chopin-piano-competition.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-887cf4eb-ac02-55e5-b233-4c443c7eb826/job-1795196643734/article-887cf4eb-ac02-55e5-b233-4c443c7eb826-job-1795196643734.mp3', '--title', '\u2018The Tuners\u2019: The Hidden Contest at the International Chopin Piano Competition', '--rights-confirmed']'"
+      "url": "https://www.nytimes.com/2026/12/09/theater/best-theater-of-2026.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     }
   ]
 }
