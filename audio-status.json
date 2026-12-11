@@ -1,38 +1,30 @@
 {
-  "attempted": 8,
+  "attempted": 6,
   "published": 0,
   "failures": [
     {
-      "url": "https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-28909b74-b5a4-5e6e-adda-5120bd429fe5/job-1796938400816/article-28909b74-b5a4-5e6e-adda-5120bd429fe5-job-1796938400816.mp3', '--title', 'Rubio and Vance Diverge on Nvidia, Iran and the Future of \u2018America First\u2019', '--rights-confirmed']' returned non-zero exit status 1"
+      "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-8d805ce7-b606-5e63-b104-58106d10d64e/job-1796983334633/article-8d805ce7-b606-5e63-b104-58106d10d64e-job-1796983334633.mp3', '--title', 'U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion', '--rights-confirmed']' returned non-zero exit s"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
-      "error": "HTTP 200; Content-Type: text/html; charset=utf-8; final host: www.nytimes.com\nReceived 268683 approximate HTML bytes\nAudio source discovery failed: No audio tag or og:audio metadata found in the server HTML; the player may be rendered by JavaScript or unavailable for this article"
+      "url": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-american-pie-pop-culture.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/arts/music/don-mclean-american-pie-pop-culture.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-375b45e2-254c-521f-8f09-7380bbf4a4b7/job-1796955008347/article-375b45e2-254c-521f-8f09-7380bbf4a4b7-job-1796955008347.mp3', '--title', 'The Enduring Pop Culture Life of \u2018American Pie\u2019', '--rights-confirmed']' returned non-zero exit status 1."
     },
     {
-      "url": "https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-4925911b-9093-5f33-a376-4451f86db1cc/job-1796940267036/article-4925911b-9093-5f33-a376-4451f86db1cc-job-1796940267036.mp3', '--title', 'Israel\u2019s \u2018Evil Government\u2019 Is Gone', '--rights-confirmed']' returned non-zero exit status 1."
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-eb6bb29a-3e51-506f-bf77-9715a65d9d09/job-1796995455716/article-eb6bb29a-3e51-506f-bf77-9715a65d9d09-job-1796995455716.mp3', '--title', 'Head of Nuclear Watchdog Calls War With Iran a \u2018Waste of Time\u2019', '--rights-confirmed']' returned non-zero exit"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-fbi-special-agent.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/us/politics/trump-fbi-special-agent.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-c7b7bd29-bfcf-5520-9e58-b56ec062d8d9/job-1796928275488/article-c7b7bd29-bfcf-5520-9e58-b56ec062d8d9-job-1796928275488.mp3', '--title', 'Special Agent Trump: At F.B.I., a President Eager for Titles Gains Another', '--rights-confirmed']' returned non-zero exit st"
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-a98dd240-f0a5-53e9-bde4-848cd8c5231f/job-1796943392333/article-a98dd240-f0a5-53e9-bde4-848cd8c5231f-job-1796943392333.mp3', '--title', 'House Passes Measure to Limit Trump\u2019s Power to Continue War With Iran', '--rights-confirmed']' returned non-zero exit sta"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/10/us/politics/israel-eisenkot-netanyahu-democrats.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/us/politics/israel-eisenkot-netanyahu-democrats.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-e00eb385-7791-53cf-a113-9f6ffc85cf72/job-1796941585766/article-e00eb385-7791-53cf-a113-9f6ffc85cf72-job-1796941585766.mp3', '--title', 'Netanyahu\u2019s Ouster as Israel\u2019s Prime Minister Gives Democrats Hope, and Some Caution', '--rights-confirmed']' ret"
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-a0807bfb-50ef-5968-9c58-fe2720f6967c/job-1796960034972/article-a0807bfb-50ef-5968-9c58-fe2720f6967c-job-1796960034972.mp3', '--title', 'Netanyahu\u2019s Ouster May Purge Some of the Anger at Israel in Washington', '--rights-confirmed']' returned non-zero exi"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-78b1955d-f381-5979-852d-723a3a04a999/job-1796939713510/article-78b1955d-f381-5979-852d-723a3a04a999-job-1796939713510.mp3', '--title', 'Read Gadi Eisenkot\u2019s Speech to Israel\u2019s Parliament', '--rights-confirmed']' returned non-zero exit status 1."
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-fb92d97f-5105-57e5-8817-09e8fd2fd620/job-1796924706841/article-fb92d97f-5105-57e5-8817-09e8fd2fd620-job-1796924706841.mp3', '--title', 'Divided Fed Finalizes Looser Capital Rules for Banks', '--rights-confirmed']' returned non-zero exit status 1."
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/10/us/texas-mayors-power-democratic-control.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/us/texas-mayors-power-democratic-control.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-b3662c52-1106-5ed8-8e4b-25acd5904717/job-1796922287481/article-b3662c52-1106-5ed8-8e4b-25acd5904717-job-1796922287481.mp3', '--title', 'Democrats Won Big in Texas. Now Mayors Want Their Power Back.', '--rights-confirmed']' returned non-zero exit status 1."
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-f1ad9d98-bd15-5a6c-aaf1-178e9137d8fa/job-1796931609673/article-f1ad9d98-bd15-5a6c-aaf1-178e9137d8fa-job-1796931609673.mp3', '--title', 'Senators Vent Frustration With the Iran War and Those Running It', '--rights-confirmed']' returned non-zero exit status 1."
     }
   ]
 }
