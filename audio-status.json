@@ -3,35 +3,35 @@
   "published": 0,
   "failures": [
     {
-      "url": "https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html",
+      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
+      "url": "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/11/us/politics/democrats-generational-change-committees.html",
+      "url": "https://www.nytimes.com/2026/12/12/briefing/party-favor.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/11/us/politics/mississippi-redistricting-map-state-legislature-republicans.html",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/11/12/opinion/dementia-memory-alaska-wilderness-sounds.html",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/11/us/milwaukee-shooting-attacks-on-american-mosques.html",
+      "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     }
   ]
