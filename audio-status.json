@@ -3,36 +3,36 @@
   "published": 0,
   "failures": [
     {
-      "url": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-5ff2eb11-c979-50a3-973f-02a4cabf977f/job-1797256286929/article-5ff2eb11-c979-50a3-973f-02a4cabf977f-job-1797256286929.mp3', '--title', 'Israel Starts Long-Anticipated Inquiry Into Oct. 7 Attacks', '--rights-confirmed']' returned non-zero exit sta"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/13/opinion/efficiency-saving-time-christmas.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/14/briefing/alejandro-betancourt-venezuela-oil.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/14/briefing/alejandro-betancourt-venezuela-oil.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-3a5f1225-c53f-5050-9bc4-a6152d4a7e6a/job-1797248207241/article-3a5f1225-c53f-5050-9bc4-a6152d4a7e6a-job-1797248207241.mp3', '--title', 'Trump\u2019s Oil Man', '--rights-confirmed']' returned non-zero exit status 1."
     },
     {
-      "url": "https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-88c0d852-c856-523d-bfe5-a4e7738b6474/job-1797243610571/article-88c0d852-c856-523d-bfe5-a4e7738b6474-job-1797243610571.mp3', '--title', 'Fries, Coffins, Cars: A Second \u2018China Shock\u2019 Alarms Europe', '--rights-confirmed']' returned non-zero exit sta"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-0ec4f533-9e40-5307-8c62-18c24b2fbae9/job-1797242626011/article-0ec4f533-9e40-5307-8c62-18c24b2fbae9-job-1797242626011.mp3', '--title', 'What to Know About the G20 Meeting of World Leaders', '--rights-confirmed']' returned non-zero exit status 1."
     },
     {
-      "url": "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-f35f988a-78b1-53fb-b632-b36293199624/job-1797242620099/article-f35f988a-78b1-53fb-b632-b36293199624-job-1797242620099.mp3', '--title', 'Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20', '--rights-confirmed']' returned non-zero exit"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
+      "error": "HTTP 200; Content-Type: text/html; charset=utf-8; final host: www.nytimes.com\nReceived 321656 approximate HTML bytes\nAudio source discovery failed: No audio tag or og:audio metadata found in the server HTML; the player may be rendered by JavaScript or unavailable for this article"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-14c58db9-2f9a-57c0-9ec9-79eec9941250/job-1797242524137/article-14c58db9-2f9a-57c0-9ec9-79eec9941250-job-1797242524137.mp3', '--title', 'South Texas Mosque Fires Come in a Year of Anti-Muslim Rhetoric', '--rights-confirmed']' returned non-zero exit "
     },
     {
-      "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+      "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-3f507d1a-f010-5ad0-82d3-63ba21ec0f10/job-1797243899870/article-3f507d1a-f010-5ad0-82d3-63ba21ec0f10-job-1797243899870.mp3', '--title', 'How Eisenkot Could Break With Netanyahu on Israel\u2019s Approach to Iran', '--rights-confirmed']' returned non-zero e"
     }
   ]
 }
