@@ -3,36 +3,36 @@
   "published": 0,
   "failures": [
     {
-      "url": "https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-f398928e-ed50-54d0-a26b-d0430a535211/job-1797390367127/article-f398928e-ed50-54d0-a26b-d0430a535211-job-1797390367127.mp3', '--title', 'Dashcam Video Captures Slain Driver Olivia Kim Quinn\u2019s Rage', '--rights-confirmed']' returned non-zero exit status "
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/15/us/politics/trump-g20-host-properties.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-f22c15b0-55a6-5896-af3c-8d5fc37071b8/job-1797389269089/article-f22c15b0-55a6-5896-af3c-8d5fc37071b8-job-1797389269089.mp3', '--title', 'Trump Brings the G20 Into His World, on His Terms, and With His Brand', '--rights-confirmed']' returned non-zero exit statu"
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/15/nyregion/laguardia-crash-air-traffic-controllers-fired.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-1750c3ec-b449-5508-8957-595b58a00780/job-1797384865917/article-1750c3ec-b449-5508-8957-595b58a00780-job-1797384865917.mp3', '--title', '2 Air Traffic Controllers Fired for Leaving Early on Night of Deadly LaGuardia Crash', '--rights-confirmed"
+      "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/15/us/politics/doj-grand-jury-comey-indictment.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-353803ed-9b9e-5e26-9260-03335e89f737/job-1797374400678/article-353803ed-9b9e-5e26-9260-03335e89f737-job-1797374400678.mp3', '--title', 'Before Judge Dismissed Charges, a Grand Jury Also Rejected Efforts to Indict Comey', '--rights-confirmed']' returned "
+      "url": "https://www.nytimes.com/2026/12/16/dining/best-desserts-america-2026.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/15/opinion/medical-diagnosis-suffering-relief.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/15/opinion/medical-diagnosis-suffering-relief.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-d4b7d294-b32d-51c6-be0d-5522e062760f/job-1797370087419/article-d4b7d294-b32d-51c6-be0d-5522e062760f-job-1797370087419.mp3', '--title', 'A Diagnosis Can Be a Blessing or a Curse', '--rights-confirmed']' returned non-zero exit status 1."
+      "url": "https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/15/us/christian-castro-agent-minneapolis-extradition-texas.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-411b60b4-93b6-55b4-b88f-41c511c8797c/job-1797368678332/article-411b60b4-93b6-55b4-b88f-41c511c8797c-job-1797368678332.mp3', '--title', 'Another U.S. Agent Charged in Minneapolis Fought Extradition From Texas', '--rights-confirmed']' returned"
+      "url": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html",
-      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/observatorio-widget/observatorio-widget/scripts/transcribe_authorized_audio.py', '--article-url', 'https://www.nytimes.com/2026/12/15/us/miami-billionaires-celebrities-g20.html', '--audio-url', 'https://static.nytimes.com/narrated-articles/synthetic/article-2071e3cc-66b4-5a0b-aa72-95b64a4b42a4/job-1797357159949/article-2071e3cc-66b4-5a0b-aa72-95b64a4b42a4-job-1797357159949.mp3', '--title', 'Tech Titans, Billionaires and Shakira: Miami Embraces Its G20 Spotlight', '--rights-confirmed']' returned non-zero exit sta"
+      "url": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/15/arts/breakout-stars-2026-music-tv-movies.html",
-      "error": "HTTP 200; Content-Type: text/html; charset=utf-8; final host: www.nytimes.com\nReceived 389916 approximate HTML bytes\nAudio source discovery failed: No audio tag or og:audio metadata found in the server HTML; the player may be rendered by JavaScript or unavailable for this article"
+      "url": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     }
   ]
 }
