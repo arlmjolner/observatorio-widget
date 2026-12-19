@@ -3,35 +3,35 @@
   "published": 0,
   "failures": [
     {
-      "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+      "url": "https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+      "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
+      "url": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/18/us/san-francisco-road-rage-shooting.html",
+      "url": "https://www.nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
+      "url": "https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
+      "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+      "url": "https://www.nytimes.com/2026/12/19/opinion/trump-epstein-files-house-democrats.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     }
   ]
