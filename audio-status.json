@@ -1,7 +1,11 @@
 {
-  "attempted": 8,
+  "attempted": 7,
   "published": 0,
   "failures": [
+    {
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
+    },
     {
       "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
@@ -11,19 +15,11 @@
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+      "url": "https://www.nytimes.com/2026/12/25/opinion/tech-ceos-taste-fashion.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
       "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/25/style/sifting-through-other-peoples-stuff-hes-getting-a-degree-in-real-life.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
