@@ -1,13 +1,13 @@
 {
-  "attempted": 7,
+  "attempted": 5,
   "published": 0,
   "failures": [
     {
-      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+      "url": "https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+      "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
@@ -19,15 +19,7 @@
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     },
     {
-      "url": "https://www.nytimes.com/2026/12/26/opinion/restaurants-big-food-suppliers-independent.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html",
-      "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
-    },
-    {
-      "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+      "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
       "error": "Audio source discovery failed: Publisher HTML request returned HTTP 403 Forbidden; URL host: www.nytimes.com"
     }
   ]
